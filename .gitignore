@@ -1,0 +1,25 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# Secrets
+.env
+!.env.example
+
+# Node
+node_modules/
+dist/
+*.local
+
+# Editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+
+# Local tooling (not project files)
+.claude/
+skills-lock.json

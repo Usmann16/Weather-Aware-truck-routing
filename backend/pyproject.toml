@@ -1,0 +1,8 @@
+[tool.ruff]
+line-length = 79
+target-version = "py312"
+
+[tool.ruff.lint]
+# E/W = pycodestyle (PEP 8), F = pyflakes, I = import order,
+# N = PEP 8 naming, B = bugbear, UP = modern syntax.
+select = ["E", "W", "F", "I", "N", "B", "UP"]
